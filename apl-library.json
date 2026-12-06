@@ -1,0 +1,20 @@
+{
+  "name": "openbb_us_eia",
+  "package": "openbb-us-eia",
+  "version": "1.0.0",
+  "title": "مكتبة openbb_us_eia — مكتبة openbb_us_eia للغة APL للغة APL",
+  "description": "مكتبة openbb_us_eia للغة APL. كلمات عربية للغة APL تلف حزمة openbb_us_eia.",
+  "entry": "openbb_us_eia_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "openbb-us-eia"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "openbb_us_eia"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-openbb_us_eia"
+}
